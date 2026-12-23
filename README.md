@@ -29,11 +29,4 @@
 
 ![divider](assets/endfield-divider.svg)
 
-## ![](assets/ef-tri.svg) `// 02` 活動紀錄 · ACTIVITY ![](assets/ef-arrow.svg)
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JohnsonChung&show_icons=true&bg_color=141517&title_color=FFE600&text_color=ECEBE6&icon_color=FF4400&border_color=363A45&border_radius=0" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JohnsonChung&layout=compact&bg_color=141517&title_color=FFE600&text_color=ECEBE6&border_color=363A45&border_radius=0" alt="Top Languages" />
-</div>
-
 ![divider](assets/endfield-divider.svg)
