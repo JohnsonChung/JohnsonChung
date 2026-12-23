@@ -26,20 +26,10 @@
 
 ![divider](assets/endfield-divider.svg)
 
-## ![](assets/ef-tri.svg) `// 02` 公開專案 · PUBLIC REPOSITORIES ![](assets/ef-arrow.svg)
-
-<div align="center">
-  <a href="https://github.com/JohnsonChung/arkplots-graph"><img src="assets/card-arkplots.svg" alt="arkplots-graph" width="49%" /></a>
-  <a href="https://github.com/JohnsonChung/taipei-anime-walk"><img src="assets/card-taipei.svg" alt="taipei-anime-walk" width="49%" /></a>
-</div>
-<div align="center">
-  <a href="https://github.com/JohnsonChung/bjd-commission-builder"><img src="assets/card-bjd.svg" alt="bjd-commission-builder" width="49%" /></a>
-  <a href="https://github.com/JohnsonChung/antigravity-blender-mcp"><img src="assets/card-falconcam.svg" alt="antigravity-blender-mcp" width="49%" /></a>
-</div>
 
 ![divider](assets/endfield-divider.svg)
 
-## ![](assets/ef-tri.svg) `// 03` 活動紀錄 · ACTIVITY ![](assets/ef-arrow.svg)
+## ![](assets/ef-tri.svg) `// 02` 活動紀錄 · ACTIVITY ![](assets/ef-arrow.svg)
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=JohnsonChung&show_icons=true&bg_color=141517&title_color=FFE600&text_color=ECEBE6&icon_color=FF4400&border_color=363A45&border_radius=0" alt="GitHub Stats" />
